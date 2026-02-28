@@ -26,6 +26,7 @@ Encrypt files securely before placing them into a simulated cloud storage folder
 ## ⚙️ Installation
 
 1. Clone the repository:
+   git clone https://github.com/AchManas/SecureCloudStorageSimulation.git
 
 2. Install dependencies:
     pip install -r requirements.txt
